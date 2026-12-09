@@ -1,7 +1,7 @@
 # Faction_Armory_Stats_Tracker
 Tracker for average armory item usage and statistics
 
-## Install and run (Windows)
+## Install and run (Windows) (WIP - Non-Fuctional)
 
 Download and run [FactionArmoryStatsTracker-Setup.exe from GitHub Releases](https://github.com/NikolayNPanev/Faction_Armory_Stats_Tracker/releases). The installer is per-user and does not need administrator access. Choose whether to create a desktop shortcut, then launch **Faction Armory Stats Tracker** from the Start Menu. On the first refresh, enter your Torn API key. The key and armory data stay in your Windows user profile and are not removed when the app is uninstalled.
 
